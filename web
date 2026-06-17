@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elan's 3D Prints</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111827;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+header h1{
+    font-size:3rem;
+    margin:0;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:#1f2937;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    text-align:center;
+}
+
+.price{
+    font-size:2rem;
+    font-weight:bold;
+    color:#60a5fa;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:1rem;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0f172a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🐉 Elan's 3D Prints</h1>
+<p>Flexi Animals • Dragons • Custom Prints</p>
+<p>📍 Washington, DC</p>
+</header>
+
+<section>
+<h2 align="center">Prices</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Small</h3>
+<p class="price">$8</p>
+</div>
+
+<div class="card">
+<h3>Medium</h3>
+<p class="price">$15</p>
+</div>
+
+<div class="card">
+<h3>Large</h3>
+<p class="price">$25</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 align="center">Custom Orders</h2>
+<p align="center">
+Want special colors, names, or unique designs?
+Custom orders start at $5 extra.
+</p>
+</section>
+
+<section>
+<h2 align="center">Why Buy From Me?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🔥 High Quality</h3>
+<p>Printed on a Bambu Lab printer.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Cool Colors</h3>
+<p>Lots of awesome filament choices.</p>
+</div>
+
+<div class="card">
+<h3>🐍 Flexi Animals</h3>
+<p>Moveable and fun designs.</p>
+</div>
+
+</div>
+</section>
+
+<section align="center">
+<h2>Order Now</h2>
+<p>Contact me for custom orders and pickup details.</p>
+<button>Message Me</button>
+</section>
+
+<footer>
+<p>© 2026 Elan's 3D Prints | Washington, DC</p>
+</footer>
+
+</body>
+</html>
